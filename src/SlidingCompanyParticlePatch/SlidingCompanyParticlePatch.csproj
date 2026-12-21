@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>com.wallet.SlidingCompanyParticlePatch</AssemblyName>
+    <AssemblyTitle>SlidingCompanyParticlePatch</AssemblyTitle>
+    <RootNamespace>SlidingCompanyParticlePatch</RootNamespace>
+    <RepositoryUrl>https://github.com/Walletrid/SlidingCompanyParticlePatch</RepositoryUrl>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <IsThunderstorePackable>true</IsThunderstorePackable>
+    <ThunderstoreName>SlidingCompanyParticlePatch</ThunderstoreName>
+    <ThunderstoreDescription>Disables sliding from emmitting particles so SlidingCompany doesn%27t spam 20000 error logs (Not a lie)</ThunderstoreDescription>
+    <ThunderstoreCommunities>lethal-company</ThunderstoreCommunities>
+    <ThunderstoreCategories>clientside;misc</ThunderstoreCategories>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ModFile Include="$(TargetPath)" Destination="plugins/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ThunderstorePackageFile Include="$(SolutionRoot)README.md" />
+    <ThunderstorePackageFile Include="$(SolutionRoot)CHANGELOG.md" />
+    <ThunderstorePackageFile Include="$(SolutionRoot)icon.png" />
+    <ThunderstorePackageFile Include="$(SolutionRoot)LICENSE" />
+    <ThunderstoreDependency Include="BepInEx-BepInExPack" Version="5.4.2305" />
+    <ThunderstoreDependency Include="CoddingCatPL-SlidingCompany" Version="1.1.2" />
+    <Reference Include="$(MortarDependency_CoddingCatPL_SlidingCompany)**/*.dll" Condition="'$(MortarDependency_CoddingCatPL_SlidingCompany)' != ''" Private="false" />
+    <ThunderstoreDependency Include="Hamunii-AutoHookGenPatcher" Version="1.1.1" />
+    <Reference Include="$(MortarDependency_Hamunii_AutoHookGenPatcher)**/*.dll" Condition="'$(MortarDependency_Hamunii_AutoHookGenPatcher)' != ''" Private="false" />
+  </ItemGroup>
+</Project>

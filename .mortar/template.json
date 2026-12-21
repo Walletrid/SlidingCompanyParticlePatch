@@ -1,0 +1,21 @@
+{
+  "template": "Rethunk-Tech/mortar-bepinex5-template",
+  "ref": "v0.2.2",
+  "name": "SlidingCompanyParticlePatch",
+  "values": {
+    "assets": "false",
+    "audience": "client",
+    "categories": "clientside|misc",
+    "config": "false",
+    "configSync": "false",
+    "description": "Disables sliding from emmitting particles so SlidingCompany doesn't spam 20000 error logs (Not a lie)",
+    "idPrefix": "com.wallet",
+    "loaderPackVersion": "5.4.2305",
+    "modAuthor": "Wallet",
+    "netcode": "false",
+    "repositoryUrl": "https://github.com/Walletrid/SlidingCompanyParticlePatch",
+    "team": "Wallet"
+  },
+  "game": "lethal-company",
+  "templateIcon": "983d4b2b4b9d25da1f4d005ebd711cbe6cf3c3273fff34283a1ec32222efdc0a"
+}
