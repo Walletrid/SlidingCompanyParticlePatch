@@ -1,5 +1,6 @@
 using BepInEx;
 using BepInEx.Logging;
+using SlidingCompanyParticlePatch.Patches;
 
 namespace SlidingCompanyParticlePatch;
 
@@ -13,6 +14,13 @@ public class Plugin : BaseUnityPlugin
     private void Awake()
     {
         Log = Logger;
-        Log.LogInfo($"{MyPluginInfo.Name} {MyPluginInfo.Version} loaded");
+
+        ApplyPatches();
+        Log.LogInfo($"{MyPluginInfo.Name} {MyPluginInfo.Version} loaded and patched EmitDust()");
+    }
+
+    private void ApplyPatches()
+    {
+        On.PlayerSlide.EmitDust += EmitDustOverridePatch.EmitDustPatch;
     }
 }

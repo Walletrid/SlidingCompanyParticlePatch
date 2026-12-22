@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="src/SlidingCompanyParticlePatch/SlidingCompanyParticlePatch.csproj" />
+  <Project Path="src/SlidingCompanyParticlePatch/SlidingCompanyParticlePatch.csproj">
+    <BuildType Solution="Debug|*" Project="Release" />
+    <BuildType Solution="Release|*" Project="Debug" />
+  </Project>
 </Solution>

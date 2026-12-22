@@ -28,6 +28,8 @@
     <ThunderstoreDependency Include="CoddingCatPL-SlidingCompany" Version="1.1.2" />
     <Reference Include="$(MortarDependency_CoddingCatPL_SlidingCompany)**/*.dll" Condition="'$(MortarDependency_CoddingCatPL_SlidingCompany)' != ''" Private="false" />
     <ThunderstoreDependency Include="Hamunii-AutoHookGenPatcher" Version="1.1.1" />
+    <Reference Include="MMHOOK_Assembly-CSharp"><HintPath>C:/Users/Luiz Felipe/AppData/Local/Mortar/profiles/lethal-company/f436a6fee345fcac/BepInEx/plugins/MMHOOK/Managed/MMHOOK_Assembly-CSharp.dll</HintPath></Reference>
+    <Reference Include="MMHOOK_Assembly-CSharp"><HintPath>C:/Users/Luiz Felipe/AppData/Local/Mortar/profiles/lethal-company/f436a6fee345fcac/BepInEx/plugins/MMHOOK/plugins/MMHOOK_CoddingCat.SlidingCompany.dll</HintPath></Reference>
     <Reference Include="$(MortarDependency_Hamunii_AutoHookGenPatcher)**/*.dll" Condition="'$(MortarDependency_Hamunii_AutoHookGenPatcher)' != ''" Private="false" />
   </ItemGroup>
 </Project>
